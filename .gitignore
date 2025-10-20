@@ -1,0 +1,7 @@
+node_modules
+.env
+*.txt
+package-lock.json
+src/database/*.db
+*.log
+temp/
